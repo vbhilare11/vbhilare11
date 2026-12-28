@@ -14,3 +14,12 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+# Vipul Bhilare
+
+Cloud / DevOps engineer, Somerville, MA. Independent researcher on autoscaling and
+progressive delivery for bursty batch workloads on Kubernetes.
+
+- **k8s-genomics-pipeline-bench** — open, reproducible benchmark of KEDA, HPA and Flagger
+  on a real short-read alignment pipeline. Preprint: <https://doi.org/10.5281/zenodo.24899333>
+  (under review at IEEE Access, Access-2026-67556). Code and data: <https://doi.org/10.5281/zenodo.24898870>
+- ORCID: <https://orcid.org/0009-0009-7580-1228>
